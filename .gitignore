@@ -1,0 +1,13 @@
+# NHAI sample data and anything derived from it must NOT be published (hackathon terms)
+data/
+outputs/
+*.zip
+*.pdf
+*.kmz
+*.xlsx
+.cache/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
